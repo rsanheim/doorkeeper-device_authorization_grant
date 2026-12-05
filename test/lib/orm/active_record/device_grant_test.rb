@@ -12,6 +12,12 @@ module Doorkeeper
         )
       end
 
+      # Some tests replace the whole Doorkeeper configuration: reload the
+      # initializer so the dummy application settings do not leak out.
+      teardown do
+        load ::Rails.root.join('config/initializers/doorkeeper.rb')
+      end
+
       test 'it has the correct table name' do
         assert_equal 'oauth_device_grants', DeviceGrant.table_name
       end
