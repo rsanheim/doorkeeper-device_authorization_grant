@@ -4,7 +4,7 @@ require:
 
 AllCops:
   DisplayStyleGuide: true
-  TargetRubyVersion: 3.1
+  TargetRubyVersion: 3.3
   Exclude:
     - 'test/dummy/db/schema.rb'
 
