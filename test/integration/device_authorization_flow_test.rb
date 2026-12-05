@@ -227,10 +227,6 @@ module Doorkeeper
         assert_equal 'invalid_grant', response.parsed_body['error']
       end
 
-      test 'deliberate CI failure' do
-        flunk 'Deliberate failure to verify CI reporting on PR #1'
-      end
-
       private
 
       def sign_in
