@@ -1,5 +1,7 @@
 # Doorkeeper::DeviceAuthorizationGrant
 
+> This is a fork of [exop-group/doorkeeper-device_authorization_grant](https://github.com/exop-group/doorkeeper-device_authorization_grant), maintained for our own apps with no maintenance expectations implied. Fork releases (1.1.0 and later) are git tags only, not published to RubyGems: `gem 'doorkeeper-device_authorization_grant', github: 'rsanheim/doorkeeper-device_authorization_grant', tag: 'v1.1.0'`.
+
 OAuth 2.0 device authorization grant extension for Doorkeeper. 
 
 This library implements the OAuth 2.0 device authorization grant 
