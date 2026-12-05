@@ -8,13 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Removed
 
-- Dropped compatibility with Ruby on Rails versions < 7.
-- Dropped compatibility with Ruby versions < 3.1.
+- Dropped compatibility with Ruby on Rails versions < 8.1.
+- Dropped compatibility with Ruby versions < 3.3.
 
 ### Added
 
-- Added compatibility with Ruby on Rails versions 7.1, 7.2, 8.0, and 8.1.
-- Added compatibility with Ruby versions 3.3 and 3.4.
+- Added compatibility with Ruby on Rails version 8.1.
+- Added compatibility with Doorkeeper 6.
+- Added compatibility with Ruby versions 3.3, 3.4, and 4.0.
 
 ## [1.0.3] - 2023-04-11
 ### Fixed
