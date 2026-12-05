@@ -69,6 +69,7 @@ module Doorkeeper
         travel 6.seconds
         request_access_token
 
+        assert_response :bad_request
         assert_equal 'authorization_pending', response.parsed_body['error']
       end
 
@@ -206,6 +207,7 @@ module Doorkeeper
 
         sign_in
         post '/oauth/device', params: { user_code: @device_authorization['user_code'] }
+        assert_redirected_to oauth_device_authorizations_index_url
 
         travel 6.seconds
         assert_difference -> { DeviceGrant.count }, -1 do
@@ -229,6 +231,7 @@ module Doorkeeper
 
       def sign_in
         post '/sign_in', params: { user_id: @user.id }
+        assert_response :no_content
       end
 
       def request_device_authorization(**params)
